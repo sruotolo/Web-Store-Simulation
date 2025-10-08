@@ -1,6 +1,6 @@
 ### Store Simulator
 
-This is group project developed for the "Softwaere Engineering" course at the "Università degli Studi di Firenze".
+This is a group project developed for the "Softwaere Engineering" course at the "Università degli Studi di Firenze".
 The aim is to demonstrate a series of software engineering skills, from the use of the UML language for class, flow and use case diagrams, to implementation and testing.
 
 The program simulates a web store that allows the client to select and purchase a number of products, it then proceeds to simulate the process of delivering and tracking of the selected goods.
